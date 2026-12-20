@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Para citar este estudo, utilize os metadados abaixo."
+title: "HydraControl 2.0: da telemetria ao aprendizado de máquina na detecção de vazamentos em redes de distribuição de água"
+authors:
+  - family-names: "Viana de Jesus"
+    given-names: "Jessica Caroline"
+version: "2.0.0"
+type: software
+abstract: "Estudo piloto reproduzível de detecção de vazamentos adicionais em simulação sintética de telemetria setorial."
+keywords:
+  - "ciência de dados"
+  - "machine learning"
+  - "detecção de vazamentos"
+  - "saneamento"

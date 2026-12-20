@@ -1,0 +1,481 @@
+modelo,evento,tipo,duracao_h,detectado,atraso_h
+Original 15%,222,grande,23,1,0.0
+Original 15%,223,progressivo,20,1,12.0
+Original 15%,224,progressivo,23,1,12.0
+Original 15%,225,moderado,22,1,0.0
+Original 15%,226,moderado,22,1,1.0
+Original 15%,227,progressivo,9,1,3.0
+Original 15%,228,pequeno,16,1,11.0
+Original 15%,229,grande,21,1,0.0
+Original 15%,230,moderado,4,1,2.0
+Original 15%,231,progressivo,5,1,4.0
+Original 15%,232,grande,18,1,0.0
+Original 15%,233,pequeno,9,1,0.0
+Original 15%,234,pequeno,15,1,2.0
+Original 15%,235,pequeno,15,1,5.0
+Original 15%,236,grande,15,1,0.0
+Original 15%,237,pequeno,4,1,0.0
+Original 15%,238,grande,7,1,0.0
+Original 15%,239,progressivo,7,1,3.0
+Original 15%,240,grande,19,1,0.0
+Original 15%,241,progressivo,5,1,2.0
+Original 15%,242,progressivo,12,1,7.0
+Original 15%,243,grande,12,1,0.0
+Original 15%,244,moderado,12,1,0.0
+Original 15%,245,progressivo,13,1,6.0
+Original 15%,246,pequeno,5,0,
+Original 15%,247,grande,22,1,0.0
+Original 15%,248,pequeno,10,0,
+Original 15%,249,progressivo,8,1,3.0
+Original 15%,250,pequeno,23,0,
+Original 15%,251,progressivo,16,1,3.0
+Original 15%,252,moderado,19,1,4.0
+Original 15%,253,moderado,7,1,0.0
+Original 15%,254,progressivo,6,1,4.0
+Original 15%,255,pequeno,7,1,0.0
+Original 15%,256,moderado,15,1,2.0
+Original 15%,257,grande,18,1,0.0
+Original 15%,258,pequeno,7,1,1.0
+Original 15%,259,progressivo,20,1,13.0
+Original 15%,260,grande,10,1,0.0
+Original 15%,261,progressivo,20,1,7.0
+Original 15%,262,moderado,17,1,0.0
+Original 15%,263,progressivo,16,1,2.0
+Original 15%,264,pequeno,15,1,0.0
+Original 15%,265,progressivo,8,1,3.0
+Original 15%,266,pequeno,23,1,10.0
+Original 15%,267,pequeno,15,0,
+Original 15%,268,grande,4,1,2.0
+Original 15%,269,moderado,12,0,
+Original 15%,270,pequeno,21,0,
+Original 15%,271,grande,20,1,0.0
+Original 15%,272,progressivo,8,1,5.0
+Original 15%,273,pequeno,23,0,
+Original 15%,274,moderado,21,1,6.0
+Original 15%,275,progressivo,14,1,11.0
+Original 15%,276,moderado,17,1,0.0
+Original 15%,277,progressivo,14,0,
+Original 15%,278,pequeno,13,1,12.0
+Original 15%,279,grande,17,1,0.0
+Original 15%,280,moderado,6,1,0.0
+Original 15%,281,pequeno,13,1,2.0
+Original 15%,282,moderado,16,1,2.0
+Original 15%,283,pequeno,22,1,4.0
+Original 15%,284,pequeno,8,1,0.0
+Original 15%,285,pequeno,10,1,5.0
+Original 15%,286,progressivo,11,1,5.0
+Original 15%,287,pequeno,24,1,6.0
+Original 15%,288,pequeno,5,0,
+Original 15%,289,moderado,18,1,0.0
+Original 15%,290,pequeno,23,1,7.0
+Original 15%,291,pequeno,6,1,2.0
+Original 15%,292,progressivo,8,0,
+Original 15%,293,pequeno,21,0,
+Original 15%,294,progressivo,14,1,5.0
+Original 15%,295,pequeno,6,0,
+Original 15%,296,pequeno,19,1,4.0
+Original 15%,297,grande,18,1,0.0
+Original 15%,298,pequeno,18,1,1.0
+Original 15%,299,grande,20,1,0.0
+Original 15%,300,grande,20,1,0.0
+Original 15%,301,pequeno,17,0,
+Original 15%,302,progressivo,23,1,9.0
+Original 15%,303,grande,11,1,0.0
+Original 15%,304,progressivo,23,1,12.0
+Original 15%,305,pequeno,20,1,2.0
+Original 15%,306,grande,10,1,0.0
+Original 15%,307,pequeno,9,0,
+Original 15%,308,grande,17,1,0.0
+Original 15%,309,moderado,18,1,1.0
+Original 15%,310,moderado,18,1,0.0
+Original 15%,311,progressivo,24,1,22.0
+Original 15%,312,pequeno,9,1,3.0
+Original 15%,313,progressivo,6,1,4.0
+Original 15%,314,pequeno,5,0,
+Original 15%,315,grande,11,1,0.0
+Original 15%,316,pequeno,20,1,12.0
+Original 15%,317,moderado,9,1,8.0
+Estatístico calibrado,222,grande,23,1,0.0
+Estatístico calibrado,223,progressivo,20,1,5.0
+Estatístico calibrado,224,progressivo,23,1,7.0
+Estatístico calibrado,225,moderado,22,1,1.0
+Estatístico calibrado,226,moderado,22,1,1.0
+Estatístico calibrado,227,progressivo,9,1,3.0
+Estatístico calibrado,228,pequeno,16,1,1.0
+Estatístico calibrado,229,grande,21,1,0.0
+Estatístico calibrado,230,moderado,4,1,2.0
+Estatístico calibrado,231,progressivo,5,1,3.0
+Estatístico calibrado,232,grande,18,1,0.0
+Estatístico calibrado,233,pequeno,9,1,5.0
+Estatístico calibrado,234,pequeno,15,1,2.0
+Estatístico calibrado,235,pequeno,15,1,0.0
+Estatístico calibrado,236,grande,15,1,0.0
+Estatístico calibrado,237,pequeno,4,1,1.0
+Estatístico calibrado,238,grande,7,1,0.0
+Estatístico calibrado,239,progressivo,7,1,3.0
+Estatístico calibrado,240,grande,19,1,0.0
+Estatístico calibrado,241,progressivo,5,1,2.0
+Estatístico calibrado,242,progressivo,12,1,5.0
+Estatístico calibrado,243,grande,12,1,0.0
+Estatístico calibrado,244,moderado,12,1,0.0
+Estatístico calibrado,245,progressivo,13,1,5.0
+Estatístico calibrado,246,pequeno,5,0,
+Estatístico calibrado,247,grande,22,1,0.0
+Estatístico calibrado,248,pequeno,10,1,1.0
+Estatístico calibrado,249,progressivo,8,1,3.0
+Estatístico calibrado,250,pequeno,23,1,2.0
+Estatístico calibrado,251,progressivo,16,1,3.0
+Estatístico calibrado,252,moderado,19,1,2.0
+Estatístico calibrado,253,moderado,7,1,1.0
+Estatístico calibrado,254,progressivo,6,1,4.0
+Estatístico calibrado,255,pequeno,7,0,
+Estatístico calibrado,256,moderado,15,1,0.0
+Estatístico calibrado,257,grande,18,1,0.0
+Estatístico calibrado,258,pequeno,7,1,2.0
+Estatístico calibrado,259,progressivo,20,1,6.0
+Estatístico calibrado,260,grande,10,1,0.0
+Estatístico calibrado,261,progressivo,20,1,2.0
+Estatístico calibrado,262,moderado,17,1,0.0
+Estatístico calibrado,263,progressivo,16,1,2.0
+Estatístico calibrado,264,pequeno,15,1,2.0
+Estatístico calibrado,265,progressivo,8,1,1.0
+Estatístico calibrado,266,pequeno,23,1,1.0
+Estatístico calibrado,267,pequeno,15,1,0.0
+Estatístico calibrado,268,grande,4,1,0.0
+Estatístico calibrado,269,moderado,12,1,0.0
+Estatístico calibrado,270,pequeno,21,1,7.0
+Estatístico calibrado,271,grande,20,1,0.0
+Estatístico calibrado,272,progressivo,8,1,2.0
+Estatístico calibrado,273,pequeno,23,1,0.0
+Estatístico calibrado,274,moderado,21,1,1.0
+Estatístico calibrado,275,progressivo,14,1,2.0
+Estatístico calibrado,276,moderado,17,1,0.0
+Estatístico calibrado,277,progressivo,14,1,3.0
+Estatístico calibrado,278,pequeno,13,1,2.0
+Estatístico calibrado,279,grande,17,1,0.0
+Estatístico calibrado,280,moderado,6,1,0.0
+Estatístico calibrado,281,pequeno,13,1,1.0
+Estatístico calibrado,282,moderado,16,1,1.0
+Estatístico calibrado,283,pequeno,22,1,0.0
+Estatístico calibrado,284,pequeno,8,1,1.0
+Estatístico calibrado,285,pequeno,10,1,2.0
+Estatístico calibrado,286,progressivo,11,1,3.0
+Estatístico calibrado,287,pequeno,24,1,2.0
+Estatístico calibrado,288,pequeno,5,0,
+Estatístico calibrado,289,moderado,18,1,1.0
+Estatístico calibrado,290,pequeno,23,1,7.0
+Estatístico calibrado,291,pequeno,6,1,4.0
+Estatístico calibrado,292,progressivo,8,1,7.0
+Estatístico calibrado,293,pequeno,21,0,
+Estatístico calibrado,294,progressivo,14,1,6.0
+Estatístico calibrado,295,pequeno,6,0,
+Estatístico calibrado,296,pequeno,19,1,6.0
+Estatístico calibrado,297,grande,18,1,0.0
+Estatístico calibrado,298,pequeno,18,1,2.0
+Estatístico calibrado,299,grande,20,1,0.0
+Estatístico calibrado,300,grande,20,1,0.0
+Estatístico calibrado,301,pequeno,17,1,2.0
+Estatístico calibrado,302,progressivo,23,1,9.0
+Estatístico calibrado,303,grande,11,1,1.0
+Estatístico calibrado,304,progressivo,23,1,10.0
+Estatístico calibrado,305,pequeno,20,1,2.0
+Estatístico calibrado,306,grande,10,1,0.0
+Estatístico calibrado,307,pequeno,9,0,
+Estatístico calibrado,308,grande,17,1,0.0
+Estatístico calibrado,309,moderado,18,1,2.0
+Estatístico calibrado,310,moderado,18,1,1.0
+Estatístico calibrado,311,progressivo,24,1,20.0
+Estatístico calibrado,312,pequeno,9,1,4.0
+Estatístico calibrado,313,progressivo,6,1,5.0
+Estatístico calibrado,314,pequeno,5,0,
+Estatístico calibrado,315,grande,11,1,1.0
+Estatístico calibrado,316,pequeno,20,0,
+Estatístico calibrado,317,moderado,9,0,
+Isolation Forest,222,grande,23,1,0.0
+Isolation Forest,223,progressivo,20,1,4.0
+Isolation Forest,224,progressivo,23,1,6.0
+Isolation Forest,225,moderado,22,1,0.0
+Isolation Forest,226,moderado,22,1,1.0
+Isolation Forest,227,progressivo,9,1,3.0
+Isolation Forest,228,pequeno,16,1,9.0
+Isolation Forest,229,grande,21,1,0.0
+Isolation Forest,230,moderado,4,1,0.0
+Isolation Forest,231,progressivo,5,1,3.0
+Isolation Forest,232,grande,18,1,0.0
+Isolation Forest,233,pequeno,9,1,0.0
+Isolation Forest,234,pequeno,15,1,2.0
+Isolation Forest,235,pequeno,15,1,0.0
+Isolation Forest,236,grande,15,1,0.0
+Isolation Forest,237,pequeno,4,1,0.0
+Isolation Forest,238,grande,7,1,0.0
+Isolation Forest,239,progressivo,7,1,3.0
+Isolation Forest,240,grande,19,1,0.0
+Isolation Forest,241,progressivo,5,1,2.0
+Isolation Forest,242,progressivo,12,1,4.0
+Isolation Forest,243,grande,12,1,0.0
+Isolation Forest,244,moderado,12,1,0.0
+Isolation Forest,245,progressivo,13,1,5.0
+Isolation Forest,246,pequeno,5,0,
+Isolation Forest,247,grande,22,1,0.0
+Isolation Forest,248,pequeno,10,1,1.0
+Isolation Forest,249,progressivo,8,1,3.0
+Isolation Forest,250,pequeno,23,0,
+Isolation Forest,251,progressivo,16,1,3.0
+Isolation Forest,252,moderado,19,1,2.0
+Isolation Forest,253,moderado,7,1,0.0
+Isolation Forest,254,progressivo,6,1,3.0
+Isolation Forest,255,pequeno,7,1,3.0
+Isolation Forest,256,moderado,15,1,0.0
+Isolation Forest,257,grande,18,1,0.0
+Isolation Forest,258,pequeno,7,1,3.0
+Isolation Forest,259,progressivo,20,1,8.0
+Isolation Forest,260,grande,10,1,0.0
+Isolation Forest,261,progressivo,20,1,2.0
+Isolation Forest,262,moderado,17,1,0.0
+Isolation Forest,263,progressivo,16,1,2.0
+Isolation Forest,264,pequeno,15,1,0.0
+Isolation Forest,265,progressivo,8,1,1.0
+Isolation Forest,266,pequeno,23,1,0.0
+Isolation Forest,267,pequeno,15,1,1.0
+Isolation Forest,268,grande,4,1,0.0
+Isolation Forest,269,moderado,12,1,0.0
+Isolation Forest,270,pequeno,21,1,2.0
+Isolation Forest,271,grande,20,1,0.0
+Isolation Forest,272,progressivo,8,1,2.0
+Isolation Forest,273,pequeno,23,1,3.0
+Isolation Forest,274,moderado,21,1,0.0
+Isolation Forest,275,progressivo,14,1,3.0
+Isolation Forest,276,moderado,17,1,0.0
+Isolation Forest,277,progressivo,14,1,5.0
+Isolation Forest,278,pequeno,13,1,2.0
+Isolation Forest,279,grande,17,1,0.0
+Isolation Forest,280,moderado,6,1,0.0
+Isolation Forest,281,pequeno,13,1,0.0
+Isolation Forest,282,moderado,16,1,2.0
+Isolation Forest,283,pequeno,22,1,0.0
+Isolation Forest,284,pequeno,8,1,0.0
+Isolation Forest,285,pequeno,10,1,3.0
+Isolation Forest,286,progressivo,11,1,4.0
+Isolation Forest,287,pequeno,24,1,5.0
+Isolation Forest,288,pequeno,5,0,
+Isolation Forest,289,moderado,18,1,0.0
+Isolation Forest,290,pequeno,23,1,7.0
+Isolation Forest,291,pequeno,6,1,2.0
+Isolation Forest,292,progressivo,8,0,
+Isolation Forest,293,pequeno,21,1,10.0
+Isolation Forest,294,progressivo,14,1,5.0
+Isolation Forest,295,pequeno,6,0,
+Isolation Forest,296,pequeno,19,1,6.0
+Isolation Forest,297,grande,18,1,0.0
+Isolation Forest,298,pequeno,18,1,1.0
+Isolation Forest,299,grande,20,1,0.0
+Isolation Forest,300,grande,20,1,0.0
+Isolation Forest,301,pequeno,17,1,11.0
+Isolation Forest,302,progressivo,23,1,3.0
+Isolation Forest,303,grande,11,1,0.0
+Isolation Forest,304,progressivo,23,1,3.0
+Isolation Forest,305,pequeno,20,1,2.0
+Isolation Forest,306,grande,10,1,0.0
+Isolation Forest,307,pequeno,9,1,4.0
+Isolation Forest,308,grande,17,1,0.0
+Isolation Forest,309,moderado,18,1,1.0
+Isolation Forest,310,moderado,18,1,0.0
+Isolation Forest,311,progressivo,24,1,20.0
+Isolation Forest,312,pequeno,9,1,0.0
+Isolation Forest,313,progressivo,6,1,4.0
+Isolation Forest,314,pequeno,5,0,
+Isolation Forest,315,grande,11,1,0.0
+Isolation Forest,316,pequeno,20,1,12.0
+Isolation Forest,317,moderado,9,1,2.0
+LOF,222,grande,23,1,0.0
+LOF,223,progressivo,20,1,6.0
+LOF,224,progressivo,23,1,7.0
+LOF,225,moderado,22,1,0.0
+LOF,226,moderado,22,1,1.0
+LOF,227,progressivo,9,1,3.0
+LOF,228,pequeno,16,1,9.0
+LOF,229,grande,21,1,0.0
+LOF,230,moderado,4,1,1.0
+LOF,231,progressivo,5,1,1.0
+LOF,232,grande,18,1,0.0
+LOF,233,pequeno,9,1,7.0
+LOF,234,pequeno,15,1,2.0
+LOF,235,pequeno,15,1,1.0
+LOF,236,grande,15,1,0.0
+LOF,237,pequeno,4,1,0.0
+LOF,238,grande,7,1,0.0
+LOF,239,progressivo,7,1,3.0
+LOF,240,grande,19,1,0.0
+LOF,241,progressivo,5,1,2.0
+LOF,242,progressivo,12,1,6.0
+LOF,243,grande,12,1,0.0
+LOF,244,moderado,12,1,0.0
+LOF,245,progressivo,13,1,3.0
+LOF,246,pequeno,5,0,
+LOF,247,grande,22,1,0.0
+LOF,248,pequeno,10,1,1.0
+LOF,249,progressivo,8,1,4.0
+LOF,250,pequeno,23,1,0.0
+LOF,251,progressivo,16,1,3.0
+LOF,252,moderado,19,1,2.0
+LOF,253,moderado,7,1,0.0
+LOF,254,progressivo,6,1,4.0
+LOF,255,pequeno,7,1,5.0
+LOF,256,moderado,15,1,0.0
+LOF,257,grande,18,1,0.0
+LOF,258,pequeno,7,1,3.0
+LOF,259,progressivo,20,1,8.0
+LOF,260,grande,10,1,0.0
+LOF,261,progressivo,20,1,2.0
+LOF,262,moderado,17,1,0.0
+LOF,263,progressivo,16,1,2.0
+LOF,264,pequeno,15,1,0.0
+LOF,265,progressivo,8,0,
+LOF,266,pequeno,23,1,0.0
+LOF,267,pequeno,15,1,0.0
+LOF,268,grande,4,1,0.0
+LOF,269,moderado,12,1,0.0
+LOF,270,pequeno,21,1,0.0
+LOF,271,grande,20,1,0.0
+LOF,272,progressivo,8,1,2.0
+LOF,273,pequeno,23,1,0.0
+LOF,274,moderado,21,1,0.0
+LOF,275,progressivo,14,1,3.0
+LOF,276,moderado,17,1,0.0
+LOF,277,progressivo,14,1,3.0
+LOF,278,pequeno,13,1,3.0
+LOF,279,grande,17,1,0.0
+LOF,280,moderado,6,1,0.0
+LOF,281,pequeno,13,1,0.0
+LOF,282,moderado,16,1,1.0
+LOF,283,pequeno,22,1,0.0
+LOF,284,pequeno,8,1,0.0
+LOF,285,pequeno,10,1,2.0
+LOF,286,progressivo,11,1,3.0
+LOF,287,pequeno,24,1,0.0
+LOF,288,pequeno,5,0,
+LOF,289,moderado,18,1,0.0
+LOF,290,pequeno,23,1,7.0
+LOF,291,pequeno,6,1,4.0
+LOF,292,progressivo,8,1,7.0
+LOF,293,pequeno,21,1,9.0
+LOF,294,progressivo,14,1,6.0
+LOF,295,pequeno,6,0,
+LOF,296,pequeno,19,1,4.0
+LOF,297,grande,18,1,0.0
+LOF,298,pequeno,18,1,1.0
+LOF,299,grande,20,1,0.0
+LOF,300,grande,20,1,0.0
+LOF,301,pequeno,17,1,0.0
+LOF,302,progressivo,23,1,9.0
+LOF,303,grande,11,1,0.0
+LOF,304,progressivo,23,1,12.0
+LOF,305,pequeno,20,1,2.0
+LOF,306,grande,10,1,0.0
+LOF,307,pequeno,9,0,
+LOF,308,grande,17,1,0.0
+LOF,309,moderado,18,1,1.0
+LOF,310,moderado,18,1,0.0
+LOF,311,progressivo,24,1,20.0
+LOF,312,pequeno,9,1,4.0
+LOF,313,progressivo,6,1,4.0
+LOF,314,pequeno,5,0,
+LOF,315,grande,11,1,0.0
+LOF,316,pequeno,20,1,0.0
+LOF,317,moderado,9,1,4.0
+Random Forest,222,grande,23,1,0.0
+Random Forest,223,progressivo,20,1,4.0
+Random Forest,224,progressivo,23,1,6.0
+Random Forest,225,moderado,22,1,0.0
+Random Forest,226,moderado,22,1,1.0
+Random Forest,227,progressivo,9,1,3.0
+Random Forest,228,pequeno,16,1,4.0
+Random Forest,229,grande,21,1,0.0
+Random Forest,230,moderado,4,1,1.0
+Random Forest,231,progressivo,5,1,0.0
+Random Forest,232,grande,18,1,0.0
+Random Forest,233,pequeno,9,1,2.0
+Random Forest,234,pequeno,15,1,4.0
+Random Forest,235,pequeno,15,1,0.0
+Random Forest,236,grande,15,1,0.0
+Random Forest,237,pequeno,4,1,0.0
+Random Forest,238,grande,7,1,0.0
+Random Forest,239,progressivo,7,1,3.0
+Random Forest,240,grande,19,1,0.0
+Random Forest,241,progressivo,5,1,2.0
+Random Forest,242,progressivo,12,1,0.0
+Random Forest,243,grande,12,1,0.0
+Random Forest,244,moderado,12,1,0.0
+Random Forest,245,progressivo,13,1,6.0
+Random Forest,246,pequeno,5,0,
+Random Forest,247,grande,22,1,0.0
+Random Forest,248,pequeno,10,1,1.0
+Random Forest,249,progressivo,8,1,4.0
+Random Forest,250,pequeno,23,1,10.0
+Random Forest,251,progressivo,16,1,5.0
+Random Forest,252,moderado,19,1,3.0
+Random Forest,253,moderado,7,1,0.0
+Random Forest,254,progressivo,6,1,3.0
+Random Forest,255,pequeno,7,0,
+Random Forest,256,moderado,15,1,1.0
+Random Forest,257,grande,18,1,0.0
+Random Forest,258,pequeno,7,1,1.0
+Random Forest,259,progressivo,20,1,6.0
+Random Forest,260,grande,10,1,0.0
+Random Forest,261,progressivo,20,1,2.0
+Random Forest,262,moderado,17,1,0.0
+Random Forest,263,progressivo,16,1,2.0
+Random Forest,264,pequeno,15,1,5.0
+Random Forest,265,progressivo,8,1,1.0
+Random Forest,266,pequeno,23,1,0.0
+Random Forest,267,pequeno,15,1,0.0
+Random Forest,268,grande,4,1,0.0
+Random Forest,269,moderado,12,1,0.0
+Random Forest,270,pequeno,21,1,8.0
+Random Forest,271,grande,20,1,0.0
+Random Forest,272,progressivo,8,1,2.0
+Random Forest,273,pequeno,23,1,0.0
+Random Forest,274,moderado,21,1,1.0
+Random Forest,275,progressivo,14,1,3.0
+Random Forest,276,moderado,17,1,0.0
+Random Forest,277,progressivo,14,1,3.0
+Random Forest,278,pequeno,13,1,1.0
+Random Forest,279,grande,17,1,0.0
+Random Forest,280,moderado,6,1,1.0
+Random Forest,281,pequeno,13,1,1.0
+Random Forest,282,moderado,16,1,2.0
+Random Forest,283,pequeno,22,1,0.0
+Random Forest,284,pequeno,8,1,1.0
+Random Forest,285,pequeno,10,1,3.0
+Random Forest,286,progressivo,11,1,3.0
+Random Forest,287,pequeno,24,1,4.0
+Random Forest,288,pequeno,5,0,
+Random Forest,289,moderado,18,1,0.0
+Random Forest,290,pequeno,23,1,7.0
+Random Forest,291,pequeno,6,1,2.0
+Random Forest,292,progressivo,8,1,7.0
+Random Forest,293,pequeno,21,1,10.0
+Random Forest,294,progressivo,14,1,5.0
+Random Forest,295,pequeno,6,0,
+Random Forest,296,pequeno,19,1,6.0
+Random Forest,297,grande,18,1,0.0
+Random Forest,298,pequeno,18,1,10.0
+Random Forest,299,grande,20,1,0.0
+Random Forest,300,grande,20,1,0.0
+Random Forest,301,pequeno,17,1,5.0
+Random Forest,302,progressivo,23,1,9.0
+Random Forest,303,grande,11,1,0.0
+Random Forest,304,progressivo,23,1,9.0
+Random Forest,305,pequeno,20,1,2.0
+Random Forest,306,grande,10,1,0.0
+Random Forest,307,pequeno,9,0,
+Random Forest,308,grande,17,1,0.0
+Random Forest,309,moderado,18,1,1.0
+Random Forest,310,moderado,18,1,0.0
+Random Forest,311,progressivo,24,1,20.0
+Random Forest,312,pequeno,9,1,3.0
+Random Forest,313,progressivo,6,1,4.0
+Random Forest,314,pequeno,5,0,
+Random Forest,315,grande,11,1,1.0
+Random Forest,316,pequeno,20,1,14.0
+Random Forest,317,moderado,9,1,8.0

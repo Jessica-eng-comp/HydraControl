@@ -1,0 +1,36 @@
+modelo,cenario,n,positivos,taxa_alerta
+Original 15%,erro_sensor,308,0,0.12662338
+Original 15%,grande,308,308,0.94805195
+Original 15%,moderado,251,251,0.43824701
+Original 15%,normal,9548,0,0.00408463
+Original 15%,pequeno,474,474,0.11181435
+Original 15%,pico_consumo,210,0,0.00000000
+Original 15%,progressivo,330,330,0.27272727
+Estatístico calibrado,erro_sensor,308,0,0.26623377
+Estatístico calibrado,grande,308,308,0.99350649
+Estatístico calibrado,moderado,251,251,0.88047809
+Estatístico calibrado,normal,9548,0,0.03623796
+Estatístico calibrado,pequeno,474,474,0.40717300
+Estatístico calibrado,pico_consumo,210,0,0.08095238
+Estatístico calibrado,progressivo,330,330,0.60000000
+Isolation Forest,erro_sensor,308,0,0.80194805
+Isolation Forest,grande,308,308,1.00000000
+Isolation Forest,moderado,251,251,0.93625498
+Isolation Forest,normal,9548,0,0.06378299
+Isolation Forest,pequeno,474,474,0.37974684
+Isolation Forest,pico_consumo,210,0,0.14285714
+Isolation Forest,progressivo,330,330,0.58787879
+LOF,erro_sensor,308,0,0.40909091
+LOF,grande,308,308,0.83116883
+LOF,moderado,251,251,0.35458167
+LOF,normal,9548,0,0.08472979
+LOF,pequeno,474,474,0.40084388
+LOF,pico_consumo,210,0,0.32380952
+LOF,progressivo,330,330,0.32121212
+Random Forest,erro_sensor,308,0,0.29545455
+Random Forest,grande,308,308,0.99675325
+Random Forest,moderado,251,251,0.88047809
+Random Forest,normal,9548,0,0.02880184
+Random Forest,pequeno,474,474,0.44092827
+Random Forest,pico_consumo,210,0,0.03809524
+Random Forest,progressivo,330,330,0.62727273
