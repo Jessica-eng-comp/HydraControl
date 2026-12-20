@@ -8,6 +8,8 @@ Projeto Integrador da Especialização em Ciência de Dados da UTFPR (2026)
 
 > Estudo piloto reproduzível com **dados integralmente sintéticos**. O HydraControl 2.0 não está implantado na rede pública e não utiliza dados operacionais da Sanepar.
 
+**[Acesse o dashboard interativo online](https://jessica-eng-comp.github.io/HydraControl/)** — demonstração pública, sem instalação.
+
 ## Sobre o projeto
 
 Vazamentos em tubulações subterrâneas podem permanecer despercebidos e comprometer a eficiência do abastecimento. O HydraControl propõe o monitoramento de setores menores da rede, combinando medições de entrada, saída e consumo dos imóveis. A evolução de 2026 investiga se métodos estatísticos e de aprendizado de máquina podem identificar vazamentos adicionais com maior sensibilidade que a regra original de perda medida acima de 15%.
@@ -72,7 +74,7 @@ Os resultados podem ser conferidos em [metricas.csv](resultados/metricas.csv), [
 
 ## Dashboard
 
-O painel está em [dashboard/](dashboard/). Ele explora as predições do teste, com filtros de setor, período e algoritmo, indicadores, gráficos, matriz de confusão, registro de alertas e exportação CSV.
+O painel está disponível publicamente em [GitHub Pages](https://jessica-eng-comp.github.io/HydraControl/). O código-fonte está em [dashboard/](dashboard/). Ele explora as predições do teste, com filtros de setor, período e algoritmo, indicadores, gráficos, matriz de confusão, registro de alertas e exportação CSV.
 
 Para executar localmente, abra um terminal na pasta do repositório:
 
